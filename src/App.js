@@ -1,25 +1,32 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Clients from "./components/Clients";
+import Projects from "./components/Projects";
+import Skills from "./components/Skills";
+import Services from "./components/Services";
+import Testimonials from "./components/Testimonials";
+import CTA from "./components/CTA";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
+import { useEffect } from "react";
 
-function App() {
+export default function App() {
+   useEffect(() => {
+    window.history.scrollRestoration = "manual";
+    window.scrollTo(0, 0);
+  }, []);
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <main className="min-h-screen bg-[#f7f3ec] text-[#141414]">
+      <Header />
+      <Hero />
+      <Clients />
+      <Projects />
+      <Skills />
+      <Services />
+      <Testimonials />
+      <CTA />
+      <Contact />
+      <Footer />
+    </main>
   );
 }
-
-export default App;
